@@ -12,8 +12,8 @@
   "shieldRadius": 42.5,
   "viewOffset": 0,
   "builtInWeapons": {
-    "ARM_L": "diableavionics_hoarArmL",
-    "ARM_R": "diableavionics_hoarArmR",
+    "ARM_L": "daa_hoarArmL",
+    "ARM_R": "daa_hoarArmR",
     "HEAD": "diableavionics_hoar_winee",
     "PAULDRON_L": "diableavionics_hoarPauldronL",
     "PAULDRON_R": "diableavionics_hoarPauldronR"
@@ -22,6 +22,7 @@
 	"daa_WanzerFrame",
     "strikeCraft",
     "armaa_wingCommander",
+    "armaa_spare_chassis",
     "reduced_explosion",
     "autorepair"
   ],

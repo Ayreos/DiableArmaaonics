@@ -1,13 +1,14 @@
 {
     "masterVersionFile":"https://raw.githubusercontent.com/Ayreos/DiableArmaaonics/refs/heads/main/diablearmaaonics.version",
     "modName":"diablearmaaonics",
-    "modThreadId": 26984,
+    "modThreadId":26984,
     "modNexusId":"",
-	"directDownloadURL":"https://github.com/Ayreos/DiableArmaaonics/releases/download/1.2.1/DiableArmaaonics.zip",
     "modVersion":
     {
         "major":1,
-        "minor":2,
-        "patch":"1",
+        "minor":3,
+        "patch":5
     },
+	"starsectorVersion":"0.98a-RC8",
+	"directDownloadURL":"https://github.com/Ayreos/DiableArmaaonics/releases/download/1.3.5/DiableArmaonics-1.3.5.zip",
 }

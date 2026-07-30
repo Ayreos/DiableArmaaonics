@@ -26,18 +26,18 @@
     -7
   ],
   "builtInWeapons": {
-    "LEFT": "diableavionics_warlustmissile",
+    "LEFT": "daa_warlustmissile",
     "PAULDRON": "diableavionics_warlustpauldron",
-    "RIGHT": "diableavionics_warlustgun",
-    "WS_HEAD": "diableavionics_warlusthead"
+    "RIGHT": "daa_warlustgun",
+    "WS_HEAD": "daa_warlusthead"
   },
   "builtInMods": [
 	"daa_WanzerFrame",
     "strikeCraft",
+    "escort_package",
     "armaa_wingCommander",
     "reduced_explosion",
-    "autorepair",
-    "diableavionics_avionics",
+    "autorepair"
   ],
   "builtInWings": [
     "diableavionics_warlust_wing"

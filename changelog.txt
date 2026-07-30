@@ -1,4 +1,12 @@
 
+ver 1.3.5
+-Complete rebalance of all the Wingcom Wanzers with improved usability
+-Added the Strega long range sniper unit and its holographic decoy custom system
+-Brought the wanzer unique hullmod to modern ARMAA standards
+-weapons all have role descriptors now
+-Wanzers now receive the arma ground effect bonus
+-Wanzers have "properly" set weapon groups
+
 ver 1.2b
 -cleaned up unnecessary files and remade the default variants for the wanzers. 
 -Took out some of the makeshift shields that made the wanzers a pain to fight against, but adding accelerated thrusters to all of them actually made them more painf... i mean, more fun

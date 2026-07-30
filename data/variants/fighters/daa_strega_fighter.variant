@@ -1,0 +1,27 @@
+{
+    "displayName": "7th Gen Wanzer",
+	"variantId": "daa_strega_fighter",
+    "fluxCapacitors": 10,
+    "fluxVents": 10,
+    "hullId": "daa_stregaF",
+    "hullMods": [
+        "daa_WanzerFrame",
+		"autorepair"
+    ],
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "RIFLE": "daa_strega_right"
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "HEAD": "daa_strega_head"
+            }
+        }
+    ]
+}

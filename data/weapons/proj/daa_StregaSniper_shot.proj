@@ -1,0 +1,17 @@
+{
+	"id":"daa_StregaSniper_shot",
+        "onHitEffect":"data.scripts.combatEffects.daa_WitchArcsOnHitEffect",
+	"specClass":"projectile",
+	"spawnType":"BALLISTIC_AS_BEAM",
+	"collisionClass":"RAY",
+	"collisionClassByFighter":"RAY_FIGHTER",
+	"length":100.0,
+	"hitGlowRadius":100,
+	"width":8,
+	"fadeTime":0.05,
+	"fringeColor":[217,0,255,255],
+	"coreColor":[255,225,215,255],
+	"glowRadius":55,
+	"glowColor":[143,83,168,200],
+	"bulletSprite":"graphics/missiles/missile_MIRV_warhead.png"
+}

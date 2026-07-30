@@ -15,14 +15,32 @@
     "variantId": "daa_raven_Standard",
     "weaponGroups": [
         {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diableavionics_ravenhead"
+            }
+        },
+		{
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diableavionics_ravenhead",
-                "WS0002": "diableavionics_ravenleft",
-                "WS0003": "diableavionics_ravenright",
-                "WS0005": "diableavionics_banishsmall",
-                "WS0004": "diableavionics_banishsmall"
+                "WS0002": "daa_ravenleft"
+            }
+        },
+		{
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "daa_ravenright"
+            }
+        },
+		{
+            "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+				"WS0004": "diableavionics_banishsmall",
+                "WS0005": "diableavionics_banishsmall"
             }
         }
     ]

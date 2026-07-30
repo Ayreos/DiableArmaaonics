@@ -1,0 +1,18 @@
+{
+	"id":"daa_holographic_decoy",
+	"type": "STAT_MOD",
+	"aiType": "CUSTOM",
+  
+	"statsScript": "data.scripts.shipsystems.daa_HolographicDecoySTATS",
+	"aiScript": "data.scripts.shipsystems.ai.daa_HolographicDecoyAI",
+	"in": 0.1, #this prevents misfires... maybe
+	
+	#"flickerOnCannotActivate": true,
+	#"runScriptWhileIdle": false,
+	#"runScriptWhilePaused": false,
+	#"runScriptWhileUIShowsTooltip": false,
+	  
+	"useSound": "system_phase_cloak_activate",
+	"loopSound": "system_high_energy_focus_loop",
+	"outOfUsesSound": "gun_out_of_ammo"
+}

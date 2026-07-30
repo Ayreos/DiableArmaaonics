@@ -16,9 +16,28 @@
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "ARM_L": "diableavionics_hoarArmL",
-                "ARM_R": "diableavionics_hoarArmR",
+                "ARM_L": "daa_hoarArmL"
+            }
+        },
+		  {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "ARM_R": "daa_hoarArmR"
+            }
+        },
+		  {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
                 "HEAD": "diableavionics_hoar_winee"
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "HEAD": "diableavionics_hoar_head"
             }
         }
     ]

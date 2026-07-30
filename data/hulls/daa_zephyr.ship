@@ -16,24 +16,25 @@
   "builtInWeapons": {
     "HEAD": "diableavionics_zephyr_head",
     "LEFT_ARM": "diableavionics_zephyr_leftArm",
-    "LEFT_BEAM": "diableavionics_zephyr_leftBeam",
+    "LEFT_BEAM": "daa_zephyr_leftBeam",
     "LEFT_CHEST": "diableavionics_zephyr_leftChest",
     "LEFT_PAULDRON": "diableavionics_zephyr_leftPauldron",
     "LEFT_ROD_A": "diableavionics_zephyr_leftRod",
     "LEFT_ROD_B": "diableavionics_zephyr_leftRod",
     "RAIL": "diableavionics_zephyr_rail",
     "RIGHT_ARM": "diableavionics_zephyr_rightArm",
-    "RIGHT_BEAM": "diableavionics_zephyr_rightBeam",
+    "RIGHT_BEAM": "daa_zephyr_rightBeam",
     "RIGHT_CHEST": "diableavionics_zephyr_rightChest",
     "RIGHT_PAULDRON": "diableavionics_zephyr_rightPauldron",
     "RIGHT_ROD_A": "diableavionics_zephyr_rightRod",
     "RIGHT_ROD_B": "diableavionics_zephyr_rightRod"
   },
   "builtInMods": [
+	"daa_WanzerFrame",
     "strikeCraft",
+    "delicate",
     "armaa_wingCommander",
     "reduced_explosion",
-    "daa_WanzerFrame",
     "autorepair"
   ],
   "builtInWings": [

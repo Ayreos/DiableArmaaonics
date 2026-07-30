@@ -1,10 +1,15 @@
 {
-    "id":"diablearmaaonics",
-    "name":"Diable ARMAAonics",
-    "author":"Pep/Maintained by Argonaut",	
-    "version":"1.2b",
-    "description":"Introduces pilotable wanzers using the mechanics from ARMAA.",
-    "gameVersion": "0.98a-RC5",
+    "id": "diablearmaaonics",
+    "name": "Diable ArmAonics",
+    "author": "Created by Pep, updated by Argonaut and Karmotrine Dream.",
+    "version": 
+	{
+        "major":1,
+        "minor":3,
+        "patch":5
+    },
+    "description": "Introduces pilotable Wanzers using the Strikecraft and WINGCOM mechanics from ArmA. Compatible with either major Diable fork!",
+    "gameVersion": "0.98a-RC8",
     "dependencies": [
         {
             "id": "armaa",
@@ -16,5 +21,7 @@
             "name": "Diable Avionics",
             #"version": "2.93"
         },
-    ]
+    ],
+	"jars": [ "DiableArmaonics.jar" ],
+	"modPlugin":"data.scripts.daa_DiableArmaoonicsModPlugin"
 }

@@ -12,17 +12,18 @@
   "shieldRadius": 36.5,
   "viewOffset": 0,
   "builtInMods": [
+	"daa_WanzerFrame",
     "strikeCraft",
     "armaa_wingCommander",
+    "armaa_spare_chassis",
     "reduced_explosion",
-    "daa_WanzerFrame",
     "autorepair"
   ],
   "builtInWings": [
     "diableavionics_strife_wing"
   ],
   "builtInWeapons": {
-    "A_GUN": "diableavionics_strifegun",
+    "A_GUN": "daa_strifegun",
     "B_TORSO": "diableavionics_strifeTorso",
     "C_ARML": "diableavionics_strifeLeftArm",
     "C_ARMR": "diableavionics_strifeRightArm",

@@ -1,0 +1,21 @@
+{
+	"id":"daa_nudge",
+	"type":"ENGINE_MOD",
+	"aiType":"MANEUVERING_JETS",
+	
+	"statsScript":"data.shipsystems.scripts.Diableavionics_driftStats",
+	"aiScript": "data.scripts.shipsystems.ai.daa_DriftAI",
+
+	"clampTurnRateAfter":true,
+	"clampMaxSpeedAfter":false,
+
+	#"useSound":"diableavionics_drift",
+	#"loopSound":"diableavionics_drift",
+	#"outOfUsesSound":"engine_disabled",
+	
+	"aiHints":{
+		"activeSpeedIncrease":125,
+		"burstMovementPotential":0,
+		"averageSpeedIncrease":80,
+	}
+}

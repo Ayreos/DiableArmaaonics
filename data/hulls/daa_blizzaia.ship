@@ -26,17 +26,17 @@
     -0
   ],
   "builtInWeapons": {
-    "HEAD": "diableavionics_blizzaiaHead",
-    "LEFT": "diableavionics_blizzaiaCicada",
-    "RIGHT": "diableavionics_blizzaiaGraveac",
+    "HEAD": "daa_blizzaiaHead",
+    "LEFT": "daa_blizzaiaCicada",
+    "RIGHT": "daa_blizzaiaGraveac",
     "SHOULDER_L": "diableavionics_blizzaiaShoulderL",
     "SHOULDER_R": "diableavionics_blizzaiaShoulderR"
   },
   "builtInMods": [
+	"daa_WanzerFrame",
     "strikeCraft",
     "armaa_wingCommander",
     "reduced_explosion",
-    "daa_WanzerFrame",
     "autorepair"
   ],
   "builtInWings": [
@@ -81,7 +81,7 @@
     0,
     -0
   ],
-  "shieldRadius": 33.5,
+  "shieldRadius": 38,
   "spriteName": "graphics/da/ships/blizzaia/diableavionics_blizzaia_body.png",
   "style": "DA_WANZER",
   "viewOffset": 0,

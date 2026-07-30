@@ -16,16 +16,20 @@
     "strikeCraft",
     "armaa_wingCommander",
     "reduced_explosion",
+    "delicate",
     "autorepair",
-    "eccm"
+    "eccm",
+    "armaa_spare_chassis"
   ],
   "builtInWings": [
     "diableavionics_valiant_wing"
   ],
   "builtInWeapons": {
+    "ITANOCIRCUS": "daa_valiant_itano",
     "HEAD": "diableavionics_valianthead",
-    "LEFTGUN": "diableavionics_valiantleftAA",
-    "RIGHTGUN": "diableavionics_valiantrightAA",
+    "LEFTGUN": "daa_valiant_left",
+    "RIGHTGUN": "daa_valiant_right",
+	"THUNDERBOLT": "diableavionics_thunderboltsmall",
     "TRANSFORM_00": "diableavionics_valiant_shoulder_LEFT",
     "TRANSFORM_01": "diableavionics_valiant_shoulder_RIGHT",
     "TRANSFORM_02": "diableavionics_valiant_barrel_LEFT",
@@ -40,9 +44,9 @@
   },
   "weaponSlots": [
     {
-      "id": "ITANOCIRCUS",
+      "id": "THUNDERBOLT",
       "size": "SMALL",
-      "type": "ENERGY",
+      "type": "BUILT_IN",
       "mount": "HIDDEN",
       "arc": 5,
       "angle": 0,
@@ -176,10 +180,10 @@
       "locations": [0, -10]
     },
     {
-      "id": "WS0002",
+      "id": "ITANOCIRCUS",
       "size": "SMALL",
-      "type": "MISSILE",
-      "mount": "HARDPOINT",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
       "arc": 15,
       "angle": 180,
       "locations": [-8, -0],

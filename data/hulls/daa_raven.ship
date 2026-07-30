@@ -9,7 +9,7 @@
   "center": [23, 18.5],
   "collisionRadius": 34,
   "shieldCenter": [0, -0],
-  "shieldRadius": 33,
+  "shieldRadius": 43,
   "viewOffset": 0,
   "builtInMods": [
 	"daa_WanzerFrame",
@@ -23,8 +23,8 @@
   ],
   "builtInWeapons": {
     "WS0001": "diableavionics_ravenhead",
-    "WS0002": "diableavionics_ravenleft",
-    "WS0003": "diableavionics_ravenright"
+    "WS0002": "daa_ravenleft",
+    "WS0003": "daa_ravenright"
   },
   "weaponSlots": [
     {

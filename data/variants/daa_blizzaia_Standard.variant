@@ -12,14 +12,26 @@
     ],
 	"quality": 1.0,
     "variantId": "daa_blizzaia_Standard",
-    "weaponGroups": [
+	"weaponGroups": [
         {
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "HEAD": "diableavionics_blizzaiaHead",
-                "LEFT": "diableavionics_blizzaiaCicada",
-                "RIGHT": "diableavionics_blizzaiaGraveac"
+                "LEFT": "daa_blizzaiaCicada",
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "RIGHT": "daa_blizzaiaGraveac"
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "HEAD": "daa_blizzaiaHead"
             }
         }
     ]

@@ -1,0 +1,31 @@
+{
+    "displayName": "Standard",
+    "fluxCapacitors": 10,
+    "fluxVents": 10,
+    "goalVariant": true,
+    "hullId": "daa_strega",
+    "hullMods": [
+        "auxiliarythrusters",
+        "targetingunit",
+        "stabilizedshieldemitter",
+        "heavyarmor"
+    ],
+    "quality": 1.0,
+    "variantId": "daa_strega_Standard",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "RIFLE": "daa_strega_right"
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "HEAD": "daa_strega_head"
+            }
+        }
+    ]
+}

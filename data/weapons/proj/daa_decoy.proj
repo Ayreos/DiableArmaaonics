@@ -1,0 +1,36 @@
+{
+    "id":"daa_decoy",
+    "type": "MISSILE",
+    "specClass": "missile",
+    "missileType": "MISSILE",
+    "sprite":"graphics/fx/daa_strega_decoy.png",
+    "size":[42,68],
+    "center": [23, 16],
+    "collisionRadius":5,
+    "collisionClass":"MISSILE_NO_FF",
+    "glowSprite": "graphics/fx/particlealpha_textured.png",
+	"glowColor": [150,150,250,60],
+    "trailSprite": "graphics/missiles/flare_trail1.png",
+    "explosionColor":[50,50,250,225],
+    "explosionRadius":50,
+    "maxFlightTime":20,
+    "hitpoints": 99999,
+    "fadeTime":1,
+    "trailLength": 0,
+    "trailWidth": 0,
+    "trailColor": [255, 50, 80, 150],
+    "engineSpec":{
+        "turnAcc":300,
+        "turnRate":300,
+        "acc":400,
+        "dec":200
+    },
+    "behaviorSpec":{
+        "behavior":"CUSTOM",
+        "params":{
+            "range":1000,
+            "turnRate":300,
+            "acceleration":200
+        }
+    }
+}

@@ -1,0 +1,79 @@
+{
+  "hullName": "Strega",
+  "hullId": "daa_strega",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/ships/strega/daa_strega_body.png",
+  "style": "DA_WANZER",
+  "height": 32,
+  "width": 26,
+  "center": [13, 21],
+  "collisionRadius": 39.5,
+  "shieldCenter": [0, -0],
+  "shieldRadius": 38,
+  "viewOffset": 0,
+  "builtInMods": [
+	"daa_WanzerFrame",
+	"strikeCraft",
+    "reduced_explosion",
+    "delicate",
+    "autorepair"
+  ],
+  "builtInWeapons": {
+    "ARM": "daa_strega_left",
+    "RIFLE": "daa_strega_right",
+    "HEAD": "daa_strega_head"
+  },
+  "weaponSlots": [
+    {
+      "id": "ARM",
+      "size": "SMALL",
+      "type": "DECORATIVE",
+      "mount": "TURRET",
+      "arc": 360,
+      "angle": 20.5,
+      "locations": [-5.5, 8.5]
+    },
+    {
+      "id": "RIFLE",
+      "size": "MEDIUM",
+      "type": "BUILT_IN",
+      "mount": "TURRET",
+      "arc": 90,
+      "angle": -20.5,
+      "locations": [-5.5, -8.5]
+    },
+    {
+      "id": "HEAD",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "TURRET",
+      "arc": 102,
+      "angle": 0,
+      "locations": [-6.5, -0]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-17.5, 3.5],
+      "length": 6,
+      "width": 5,
+      "angle": 180,
+      "contrailSize": 5,
+      "style": "DiableAvionicsTrail",
+    },
+    {
+      "location": [-17.5, -3.5],
+      "length": 6,
+      "width": 5,
+      "angle": -180,
+      "contrailSize": 5,
+      "style": "DiableAvionicsTrail"
+    }
+  ],
+  "bounds": [
+    28, -26.5,
+    -19, -18,
+    -19, 18,
+    27.5, 26.5
+  ]
+}

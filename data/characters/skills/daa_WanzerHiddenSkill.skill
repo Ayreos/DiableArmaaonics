@@ -1,0 +1,17 @@
+{
+	"id":"daa_WanzerHiddenSkill",
+	"governingAptitude":"combat",
+	"compressHullmods":false,
+	"scopeStr":"all ships carrying wanzers",
+	"scope":"CUSTOM",
+	"effectGroups":[
+		{
+			"requiredSkillLevel":0,
+			"effectBasedOnLevel":false,
+			"effects":[
+				{"type":"ALL_SHIPS_IN_FLEET", "script":"data.scripts.skills.daa_WanzerHiddenSkill$Level1"}
+			]
+		},
+
+	],
+}

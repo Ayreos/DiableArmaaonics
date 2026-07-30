@@ -25,15 +25,17 @@
     "ARM": "diableavionics_frostRightArm",
     "PAULDRON": "diableavionics_frostPauldron",
     "WS0001": "diableavionics_frosthead",
-    "WS0002": "diableavionics_frostLeftArm",
-    "WS0003": "diableavionics_frostBlade",
+    "WS0002": "daa_frostLeftArm",
+    "WS0003": "daa_frostBlade",
     "PAULDRON2": "diableavionics_frostPauldron2",
   },
   "builtInMods": [
+	"daa_WanzerFrame",
     "strikeCraft",
+    "rugged",
     "armaa_wingCommander",
+    "armaa_spare_chassis",
     "reduced_explosion",
-    "daa_WanzerFrame",
     "autorepair"
   ],
   "builtInWings": [

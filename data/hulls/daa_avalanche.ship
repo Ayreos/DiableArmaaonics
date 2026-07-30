@@ -1,158 +1,144 @@
 {
-  "bounds": [
-    4.5,
-    16,
-    -20,
-    -0,
-    4.5,
-    -16,
-    12,
-    -0
-  ],
-  "builtInMods": [
-    "daa_WanzerFrame",
-    "strikeCraft",
-    "armaa_wingCommander",
-    "reduced_explosion",
-    "autorepair"
-  ],
-  "builtInWings": [
-    "diableavionics_avalanche_wing"
-  ],
-  "builtInWeapons": {
-    "ARM": "diableavionics_avalancheArm",
-    "GUN": "diableavionics_avalancheGun",
-    "HEAD": "diableavionics_avalancheHead",
-    "PAULDRON_L": "diableavionics_avalanchePauldronL",
-    "PAULDRON_R": "diableavionics_avalanchePauldronR",
-    "TORSO": "diableavionics_avalancheTorso"
-  },
-  "center": [
-    12,
-    22
-  ],
-  "collisionRadius": 24,
-  "coversColor": "",
-  "engineSlots": [
-    {
-      "angle": 174.5,
-      "contrailSize": 5,
-      "length": 5.5,
-      "location": [
-        -17,
-        6
-      ],
-      "style": "DiableAvionicsTrail",
-      "width": 5
+    "hullName": "Avalanche",
+    "hullId": "daa_avalanche",
+    "hullSize": "FRIGATE",
+    "style": "DA_WANZER",
+    "spriteName": "graphics/da/ships/avalanche/diableavionics_avalanche_body.png",
+    "height": 35,
+    "width": 24,
+    "center": [
+        12, 22
+    ],
+    "collisionRadius": 24,
+    "coversColor": "",
+    "shieldCenter": [
+        -2, 0
+    ],
+    "shieldRadius": 22,
+    "viewOffset": 0,
+    "builtInMods": [
+        "daa_WanzerFrame",
+        "strikeCraft",
+        "armaa_wingCommander",
+        "reduced_explosion",
+        "autorepair"
+    ],
+    "builtInWeapons": {
+        "GUN": "daa_avalancheGun",
+        "HEAD": "daa_avalancheHead",
+        "TORSO": "daa_avalancheTorso",
+        "ARM": "diableavionics_avalancheArm",
+        "PAULDRON_L": "diableavionics_avalanchePauldronL",
+        "PAULDRON_R": "diableavionics_avalanchePauldronR"
     },
-    {
-      "angle": -174.5,
-      "contrailSize": 5,
-      "length": 5.5,
-      "location": [
-        -17,
-        -6
-      ],
-      "style": "DiableAvionicsTrail",
-      "width": 5
-    },
-    {
-      "angle": 180,
-      "contrailSize": 8,
-      "length": 6,
-      "location": [
-        -21,
-        -0
-      ],
-      "style": "DiableAvionicsTrail",
-      "width": 8
-    }
-  ],
-  "height": 35,
-  "hullId": "daa_avalanche",
-  "hullName": "Avalanche",
-  "hullSize": "FRIGATE",
-  "shieldCenter": [
-    -2,
-    -0
-  ],
-  "shieldRadius": 22,
-  "spriteName": "graphics/da/ships/avalanche/diableavionics_avalanche_body.png",
-  "style": "DA_WANZER",
-  "viewOffset": 0,
-  "weaponSlots": [
-    {
-      "angle": 10,
-      "arc": 90,
-      "id": "GUN",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "MEDIUM",
-      "type": "BUILT_IN"
-    },
-    {
-      "angle": 0,
-      "arc": 120,
-      "id": "HEAD",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "MEDIUM",
-      "type": "BUILT_IN"
-    },
-    {
-      "angle": 0,
-      "arc": 360,
-      "id": "TORSO",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "SMALL",
-      "type": "DECORATIVE"
-    },
-    {
-      "angle": 0,
-      "arc": 360,
-      "id": "PAULDRON_L",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "LARGE",
-      "type": "DECORATIVE"
-    },
-    {
-      "angle": 0,
-      "arc": 360,
-      "id": "PAULDRON_R",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "LARGE",
-      "type": "DECORATIVE"
-    },
-    {
-      "angle": 0,
-      "arc": 360,
-      "id": "ARM",
-      "locations": [
-        0,
-        -0
-      ],
-      "mount": "TURRET",
-      "size": "MEDIUM",
-      "type": "DECORATIVE"
-    }
-  ],
-  "width": 24
+    "builtInWings": [
+        "diableavionics_avalanche_wing"
+    ],
+    "builtInModules": null,
+    "weaponSlots": [
+        {
+            "id": "GUN",
+            "size": "MEDIUM",
+            "type": "BUILT_IN",
+            "mount": "TURRET",
+            "arc": 90,
+            "angle": 10,
+            "locations": [
+                       2,       12
+            ]
+        },
+        {
+            "id": "HEAD",
+            "size": "MEDIUM",
+            "type": "BUILT_IN",
+            "mount": "TURRET",
+            "arc": 120,
+            "angle": 0,
+            "locations": [
+                    -0.5,        0
+            ]
+        },
+        {
+            "id": "TORSO",
+            "size": "SMALL",
+            "type": "BUILT_IN",
+            "mount": "TURRET",
+            "arc": 360,
+            "angle": 0,
+            "locations": [
+                       0,        0
+            ]
+        },
+        {
+            "id": "PAULDRON_L",
+            "size": "LARGE",
+            "type": "DECORATIVE",
+            "mount": "TURRET",
+            "arc": 360,
+            "angle": 0,
+            "locations": [
+                       0,        0
+            ]
+        },
+        {
+            "id": "PAULDRON_R",
+            "size": "LARGE",
+            "type": "DECORATIVE",
+            "mount": "TURRET",
+            "arc": 360,
+            "angle": 0,
+            "locations": [
+                       0,        0
+            ]
+        },
+        {
+            "id": "ARM",
+            "size": "MEDIUM",
+            "type": "DECORATIVE",
+            "mount": "TURRET",
+            "arc": 360,
+            "angle": 0,
+            "locations": [
+                       0,        0
+            ]
+        }
+    ],
+    "engineSlots": [
+        {
+            "location": [
+                -17, 6
+            ],
+            "length": 5.5,
+            "width": 5,
+            "angle": 174.5,
+            "contrailSize": 5,
+            "style": "DiableAvionicsTrail"
+        },
+        {
+            "location": [
+                -17, -6
+            ],
+            "length": 5.5,
+            "width": 5,
+            "angle": -174.5,
+            "contrailSize": 5,
+            "style": "DiableAvionicsTrail"
+        },
+        {
+            "location": [
+                -21, 0
+            ],
+            "length": 6,
+            "width": 8,
+            "angle": 180,
+            "contrailSize": 8,
+            "style": "DiableAvionicsTrail"
+        }
+    ],
+    "bounds": [
+             4.5,       16,
+             -20,        0,
+             4.5,      -16,
+              12,        0
+    ]
 }

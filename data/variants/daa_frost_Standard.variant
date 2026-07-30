@@ -24,11 +24,11 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "diableavionics_frostBlade"
+                "WS0003": "daa_frostBlade"
             }
         },
         {
-            "autofire": false,
+            "autofire": true,
             "mode": "LINKED",
             "weapons": {
                 "WS0001": "diableavionics_frosthead"

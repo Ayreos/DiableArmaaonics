@@ -1,0 +1,30 @@
+{
+    "id": "daa_strega_left",
+    "specClass": "projectile",
+    "type": "DECORATIVE",
+    "size": "MEDIUM",
+    "showDamageWhenDecorative": true,
+    "projectileSpecId": "daa_decoy",
+    "barrelMode": "LINKED",
+    "animationType": "NONE",
+    "turretSprite": "graphics/ships/strega/daa_strega_left.png",
+    "hardpointSprite": "",
+    "turretOffsets": [0, 0],
+    "turretAngleOffsets": [0],
+    "hardpointOffsets": [0, 0],
+    "hardpointAngleOffsets": [0],
+    "range": 1500,
+    "speed": 300,
+    "hitpoints": 1000,
+    "OPCost": 0,
+    "ammo": 3,
+    "burstSize": 3,
+    "burstDelay": 0.01,
+    "cooldown": 0.1,
+    "effectRange": 1200,
+    "maxRange": 1500,
+    "damage": {
+        "base": 1,
+        "type": "FRAGMENTATION"
+    }
+}

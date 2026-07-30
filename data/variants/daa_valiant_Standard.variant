@@ -13,14 +13,32 @@
     "variantId": "daa_valiant_Standard",
     "weaponGroups": [
         {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "HEAD": "diableavionics_valianthead"
+            }
+        },
+		{
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "HEAD": "diableavionics_valianthead",
-                "LEFTGUN": "diableavionics_valiantleftAA",
-                "RIGHTGUN": "diableavionics_valiantrightAA",
-                "WS0002": "diableavionics_thunderboltsmall",
-                "ITANOCIRCUS": "diableavionics_burchel"
+                "LEFTGUN": "daa_valiant_left",
+                "RIGHTGUN": "daa_valiant_right"
+            }
+        },
+		{
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "THUNDERBOLT": "diableavionics_thunderboltsmall"
+            }
+        },
+		{
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "ITANOCIRCUS": "daa_valiant_itano"
             }
         }
     ]

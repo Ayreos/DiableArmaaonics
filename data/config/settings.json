@@ -1,0 +1,5 @@
+{
+    "plugins": {
+        "daa_DecoyTargetingPlugin": "data.scripts.plugins.daa_DecoyTargetingPlugin"
+    }
+}

@@ -10,6 +10,7 @@
 			"daa_valiant":0.6,
 			"daa_raven":0.6,
 			"daa_zephyr":0.6,
+			"daa_strega":0.7,
 
 		},
 	},
@@ -24,6 +25,15 @@
 			"daa_valiant",
 			"daa_raven",
 			"daa_zephyr",
+			"daa_strega",
 			],
 	},
+	"fighters":[
+			"daa_strega_wing",
+        ],
+	"priorityFighters":{
+        "fighters":[
+			"daa_strega_wing",
+        ],
+    },
 },	

@@ -1,0 +1,44 @@
+{
+  "id": "daa_strega_right",
+  "specClass": "projectile",
+  "projectileSpecId": "daa_StregaSniper_shot",
+  "fireSoundTwo": "diableavionics_virtuousSniper_fire",
+  "type": "BALLISTIC",
+  "size": "SMALL",
+  "turretSprite": "graphics/ships/strega/daa_strega_right.png",
+  "turretGlowSprite": "graphics/ships/strega/daa_strega_right_glow.png",
+  "hardpointSprite": "graphics/ships/strega/daa_strega_right.png",
+  "hardpointGlowSprite": "graphics/ships/strega/daa_strega_right_glow.png",
+  "glowColor": [
+    155,
+    100,
+    255,
+    255
+  ],
+  "turretOffsets": [
+    32,
+    -3
+  ],
+  "turretAngleOffsets": [
+    0
+  ],
+  "hardpointOffsets": [
+    57.5,
+    -3
+  ],
+  "hardpointAngleOffsets": [
+    0
+  ],
+  "barrelMode": "ALTERNATING",
+  "animationType": "MUZZLE_FLASH",
+  "interruptibleBurst": true,
+  "muzzleFlashSpec": {
+    "length": 50,
+    "spread": 5,
+    "particleSizeMin": 15,
+    "particleSizeRange": 10,
+    "particleDuration": 0.12,
+    "particleCount": 15,
+    "particleColor": [ 199,93,76,215 ]
+  }
+}
