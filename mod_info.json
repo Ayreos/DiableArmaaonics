@@ -9,7 +9,7 @@
         "patch":5
     },
     "description": "Introduces pilotable Wanzers using the Strikecraft and WINGCOM mechanics from ArmA. Compatible with either major Diable fork!",
-    "gameVersion": "0.98a-RC8",
+    "gameVersion": "0.98a-RC5",
     "dependencies": [
         {
             "id": "armaa",
