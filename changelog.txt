@@ -1,5 +1,14 @@
 
-ver 1.3.5
+ver 1.3.7 (ONLY SAVE COMPATIBLE with 1.3.5 and 1.3.6)
+-New balance pass
+-Paintjobs added (courtesy of Bass)
+-Fixes/tunings/rewrites of multiple shipsystems and their AIs (namely Frost, Hoar, Avalanche)
+
+ver 1.3.6 (ONLY SAVE COMPATIBLE with the PREVIOUS VERSION ONLY)
+-Improved the Strega sprite a little
+-Adjusted the Wingcom Frost's AI to actually use its blade
+
+ver 1.3.5 (NOT SAVE COMPATIBLE with previous versions)
 -Complete rebalance of all the Wingcom Wanzers with improved usability
 -Added the Strega long range sniper unit and its holo decoy custom system
 -weapons all have role descriptors

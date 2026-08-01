@@ -32,13 +32,6 @@
             "weapons": {
                 "HEAD": "diableavionics_hoar_winee"
             }
-        },
-		{
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "HEAD": "diableavionics_hoar_head"
-            }
         }
     ]
 }

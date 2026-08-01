@@ -2,7 +2,10 @@ name,id,flux/second,f/s (base rate),f/s (base cap),flux/use,f/u (base rate),f/u 
 Snap Drones,diableavionics_warlust_droneAA,,,,,,,,2,0.06,0,,0.5,0,,,,,,,,,,,,,graphics/icons/hullsys/drone_sensor.png
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,
 Phase Grazer Shell,daa_nudge,,,,,,,,3,0.3,1,0,0,0.5,,,,TRUE,,,,,,TRUE,,,graphics/icons/hullsys/displacer.png
-Limit Cut,daa_slash,,,,,,,,2,0.05,0.5,0.5,0.5,0.5,,,,,,,,,,,,,graphics/icons/hullsys/teleporter.png
+Limit Cut,daa_slash,,,,,,,,2,0.05,0.5,1,0.5,0.5,,,,,,,,,,,,,graphics/icons/hullsys/teleporter.png
 High Speed Mode,daa_transit,,,,,,,,,,0.75,,0.75,,TRUE,,,,,,,,FALSE,,,,graphics/icons/hullsys/displacer.png
 Aether Splitter,daa_splitter,,,,,,,,,,1.5,5,1.5,10,,,,,TRUE,,,,,TRUE,,,graphics/icons/hullsys/high_energy_focus.png
 Holographic Decoy,daa_holographic_decoy,,,,,,,,1,,1,20,2,0,,,,,,,,,,,,,graphics/icons/hullsys/displacer.png
+Hold Your Ground,daa_dakka,,,,,,,,,,0.5,7,1,15,,,,,,,,,,,,,graphics/icons/hullsys/ammo_feeder.png
+Berserker,daa_berserk,,,,,,,,,,0.5,5,0.5,15,,,,,,,,,,,,,graphics/icons/hullsys/ammo_feeder.png
+High Noon,daa_kata,,,,,,,,,,1,2,1,10,,,,,,,,,,,,,graphics/icons/hullsys/ammo_feeder.png

@@ -29,7 +29,6 @@
     "HEAD": "diableavionics_valianthead",
     "LEFTGUN": "daa_valiant_left",
     "RIGHTGUN": "daa_valiant_right",
-	"THUNDERBOLT": "diableavionics_thunderboltsmall",
     "TRANSFORM_00": "diableavionics_valiant_shoulder_LEFT",
     "TRANSFORM_01": "diableavionics_valiant_shoulder_RIGHT",
     "TRANSFORM_02": "diableavionics_valiant_barrel_LEFT",
@@ -46,7 +45,7 @@
     {
       "id": "THUNDERBOLT",
       "size": "SMALL",
-      "type": "BUILT_IN",
+      "type": "MISSILE",
       "mount": "HIDDEN",
       "arc": 5,
       "angle": 0,

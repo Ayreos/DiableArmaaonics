@@ -1,0 +1,13 @@
+{
+	"id":"daa_dakka",
+	"type":"STAT_MOD",
+	#"aiType":"WEAPON_BOOST",
+	"aiType":"CUSTOM",
+	"aiScript":"data.scripts.shipsystems.ai.daa_dakkaAI",
+	
+	"statsScript":"data.scripts.shipsystems.daa_dakkaSTATS",
+	"weaponTypes":[BALLISTIC],
+	
+	"useSound":"system_ammo_feeder",
+	"outOfUsesSound":"gun_out_of_ammo",
+}

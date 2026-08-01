@@ -1,0 +1,14 @@
+{
+	"id":"daa_kata",
+	"type":"STAT_MOD",
+	#"aiType":"WEAPON_BOOST",
+	"aiType":"CUSTOM",
+	"aiScript":"data.scripts.shipsystems.ai.daa_kataAI",
+	
+	"statsScript":"data.scripts.shipsystems.daa_kataSTATS",
+	"weaponTypes":[BALLISTIC],
+	"weaponGlowColor":[255,50,0,155],
+	
+	"useSound":"system_ammo_feeder",
+	"outOfUsesSound":"gun_out_of_ammo",
+}

@@ -25,7 +25,7 @@
                             "particleDuration":0.15,
                             "particleCount":7,
                             "particleColor":[255,240,165,200]},
-	"projectileSpecId":"diableavionics_tombstone_shot",
+	"projectileSpecId":"daa_tombstone_shot2",
 	"fireSoundTwo":"diableavionics_hoar_fire",
         "specialWeaponGlowWidth":4,
         "specialWeaponGlowHeight":10,

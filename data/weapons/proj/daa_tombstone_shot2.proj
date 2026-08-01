@@ -7,10 +7,10 @@
 	"length":15.0,
 	"hitGlowRadius":24,
 	"width":5.0,
-	"fadeTime":0.5,
-	"fringeColor":[237,237,237,205],
+	"fadeTime":0.05,
+	"fringeColor":[26,102,255,205],
 	"coreColor":[255,255,255,225],
 	"glowRadius":10,
-	"glowColor":[237,237,237,1],
+	"glowColor":[111,159,255,1],
 	"bulletSprite":"graphics/da/missiles/diableavionics_reaper.png"
 }
