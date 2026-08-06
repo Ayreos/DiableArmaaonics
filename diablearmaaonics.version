@@ -11,5 +11,5 @@
     },
 	"starsectorVersion":"0.98a-RC8",
 	"directDownloadURL":"https://github.com/Ayreos/DiableArmaaonics/releases/download/1.3.7/DiableArmaaonics.zip",
-	"changelogURL": "https://raw.githubusercontent.com/you/repo/main/changelog.md",
+	"changelogURL": "https://github.com/Ayreos/DiableArmaaonics/blob/main/changelog.md",
 }
